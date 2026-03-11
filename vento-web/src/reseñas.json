@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "nombre": "Jeremi Gonzales",
+    "puesto": "Software Developer",
+    "comentario": "El código es limpio y la interfaz 'Instagram-style' quedó impecable. Muy profesional.",
+    "estrellas": 5,
+    "destacada": false,
+    "inicial": "J"
+  },
+  {
+    "id": 2,
+    "nombre": "Ruben Dario",
+    "puesto": "Project Manager",
+    "comentario": "Excelente trabajo en el sistema hotelero. La integración con la base de datos es sólida.",
+    "estrellas": 5,
+    "destacada": true,
+    "inicial": "R"
+  },
+  {
+    "id": 3,
+    "nombre": "Cevicheria del Mar",
+    "puesto": "Cliente",
+    "comentario": "Nuestra app de delivery quedó genial. El carrito de compras funciona a la perfección.",
+    "estrellas": 5,
+    "destacada": false,
+    "inicial": "C"
+  }
+]
